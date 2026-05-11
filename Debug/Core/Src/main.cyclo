@@ -1,0 +1,16 @@
+../Core/Src/main.c:155:5:main	1
+../Core/Src/main.c:247:6:SystemClock_Config	3
+../Core/Src/main.c:289:13:MX_TIM2_Init	4
+../Core/Src/main.c:334:13:MX_GPIO_Init	1
+../Core/Src/main.c:383:24:mm_to_steps	2
+../Core/Src/main.c:394:20:step_pulse	2
+../Core/Src/main.c:406:13:bresenham_start_move	12
+../Core/Src/main.c:449:6:MoveToXYZ_mm	2
+../Core/Src/main.c:467:20:tim_set_arr_ccr	1
+../Core/Src/main.c:472:24:scurve_smoothstep_q16	3
+../Core/Src/main.c:486:20:ramp_prepare	4
+../Core/Src/main.c:513:20:ramp_update_scurve	11
+../Core/Src/main.c:584:6:StartDefaultTask	3
+../Core/Src/main.c:608:6:MPU_Config	1
+../Core/Src/main.c:643:6:HAL_TIM_PeriodElapsedCallback	11
+../Core/Src/main.c:713:6:Error_Handler	1

@@ -1,0 +1,16 @@
+../Core/Src/main.c:155:5:main	8	static
+../Core/Src/main.c:247:6:SystemClock_Config	88	static
+../Core/Src/main.c:289:13:MX_TIM2_Init	40	static
+../Core/Src/main.c:334:13:MX_GPIO_Init	40	static
+../Core/Src/main.c:383:24:mm_to_steps	32	static
+../Core/Src/main.c:394:20:step_pulse	24	static,ignoring_inline_asm
+../Core/Src/main.c:406:13:bresenham_start_move	40	static
+../Core/Src/main.c:449:6:MoveToXYZ_mm	40	static
+../Core/Src/main.c:467:20:tim_set_arr_ccr	16	static
+../Core/Src/main.c:472:24:scurve_smoothstep_q16	104	static
+../Core/Src/main.c:486:20:ramp_prepare	24	static
+../Core/Src/main.c:513:20:ramp_update_scurve	136	static
+../Core/Src/main.c:584:6:StartDefaultTask	16	static
+../Core/Src/main.c:608:6:MPU_Config	24	static
+../Core/Src/main.c:643:6:HAL_TIM_PeriodElapsedCallback	16	static
+../Core/Src/main.c:713:6:Error_Handler	4	static,ignoring_inline_asm
